@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Favorite Movies</title>
+</head>
+<body>
+
+    <h1>My Favorite Movies</h1>
+
+    <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800"
+         alt="Movie Theater"
+         width="500">
+
+    <p>
+        Welcome to my movie website. Here are some of my favorite films and why I enjoy them.
+    </p>
+
+    <a href="about.html">About This Site</a>
+
+</body>
+</html>
